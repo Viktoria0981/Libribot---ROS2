@@ -1,0 +1,4 @@
+$ /usr/bin/python3 /workspace/test/check_task.py --mode ready --wall-timeout 90 --json /workspace/evidence/fault/ready.json
+
+PASS: fresh clock, model pose, and four joints
+{"x": 4.664849208714949e-22, "y": -6.000495073368622e-13, "joints": {"elbow_joint": 2.6000000000003727, "lift_joint": 0.09999020002118082, "shoulder_joint": -1.399999999999334, "tray_rotation_joint": 4.749981882751268e-12}, "sim_time": 0.02, "samples": 0}

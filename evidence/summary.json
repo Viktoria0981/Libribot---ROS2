@@ -1,0 +1,70 @@
+{
+  "created_utc": "2026-11-29T18:33:49.033672+00:00",
+  "trials": [
+    {
+      "trial": "A",
+      "kind": "success",
+      "goals": {
+        "x": 1.2,
+        "lift": 0.22,
+        "tray": 3.14159,
+        "shoulder": 0.0,
+        "elbow": 0.0
+      },
+      "passed": true,
+      "reason": "controller exit=0, independent checker exit=0"
+    },
+    {
+      "trial": "B",
+      "kind": "success",
+      "goals": {
+        "x": 1.08,
+        "lift": 0.3,
+        "tray": 2.9,
+        "shoulder": -0.15,
+        "elbow": 0.08
+      },
+      "passed": true,
+      "reason": "controller exit=0, independent checker exit=0"
+    },
+    {
+      "trial": "fault",
+      "kind": "fault",
+      "goals": {
+        "x": 1.2,
+        "lift": 0.22,
+        "tray": 3.14159,
+        "shoulder": 0.0,
+        "elbow": 0.0
+      },
+      "passed": false,
+      "reason": "run exit=2, fault marker=False, safe checker exit=0; проверь поддержку --inject-pose-loss-at в run_task.py"
+    },
+    {
+      "trial": "regression",
+      "kind": "regression",
+      "goals": {
+        "x": 1.2,
+        "lift": 0.22,
+        "tray": 3.14159,
+        "shoulder": 0.0,
+        "elbow": 0.0
+      },
+      "passed": true,
+      "reason": "buggy exit=0, independent checker=1, observed lift=0.26999999999820157, expected=0.22, 5cm bug detected=True"
+    },
+    {
+      "trial": "regression_fixed",
+      "kind": "success",
+      "goals": {
+        "x": 1.2,
+        "lift": 0.22,
+        "tray": 3.14159,
+        "shoulder": 0.0,
+        "elbow": 0.0
+      },
+      "passed": true,
+      "reason": "controller exit=0, independent checker exit=0"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+$ /usr/bin/python3 /workspace/test/check_task.py --mode success --x 1.2 --lift 0.22 --tray 3.14159 --shoulder 0.0 --elbow 0.0 --wall-timeout 60 --json /workspace/evidence/A/check.json
+
+PASS: tolerances held for 1.00 simulation seconds
+{"x": 1.1901640230252306, "y": -6.918174944853784e-15, "joints": {"elbow_joint": 2.6792753258014637e-11, "lift_joint": 0.21999999999820138, "shoulder_joint": 1.870560484839942e-11, "tray_rotation_joint": 3.141589999999978}, "sim_time": 55.78, "samples": 199}

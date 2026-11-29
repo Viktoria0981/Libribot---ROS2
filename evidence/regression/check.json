@@ -1,0 +1,31 @@
+{
+  "mode": "success",
+  "passed": false,
+  "expected": {
+    "lift_joint": 0.22,
+    "tray_rotation_joint": 3.14159,
+    "shoulder_joint": 0.0,
+    "elbow_joint": 0.0
+  },
+  "base_x_target": 1.2,
+  "reason": "deadline exceeded",
+  "errors": {
+    "lift_joint": 0.049999999998201566,
+    "tray_rotation_joint": 2.042810365310288e-14,
+    "shoulder_joint": 1.8696705971438415e-11,
+    "elbow_joint": 2.679272720198739e-11
+  },
+  "x_error": 0.009899545015993327,
+  "observed": {
+    "x": 1.1901004549840066,
+    "y": -7.393155907612942e-15,
+    "joints": {
+      "elbow_joint": 2.679272720198739e-11,
+      "lift_joint": 0.26999999999820157,
+      "shoulder_joint": 1.8696705971438415e-11,
+      "tray_rotation_joint": 3.1415899999999795
+    },
+    "sim_time": 63.76,
+    "samples": 0
+  }
+}

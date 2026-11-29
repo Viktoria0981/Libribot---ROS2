@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="book">
+    <static>false</static>
+
+    <link name="book_link">
+      <inertial>
+        <mass>0.2</mass>
+        <inertia>
+          <ixx>0.00018</ixx>
+          <iyy>0.00039</iyy>
+          <izz>0.00056</izz>
+        </inertia>
+      </inertial>
+
+      <collision name="collision">
+        <geometry>
+          <box>
+            <size>0.15 0.10 0.03</size>
+          </box>
+        </geometry>
+      </collision>
+
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.15 0.10 0.03</size>
+          </box>
+        </geometry>
+
+        <material>
+          <ambient>0.1 0.7 0.3 1</ambient>
+          <diffuse>0.1 0.7 0.3 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

@@ -1,0 +1,31 @@
+{
+  "mode": "success",
+  "passed": true,
+  "expected": {
+    "lift_joint": 0.3,
+    "tray_rotation_joint": 2.9,
+    "shoulder_joint": -0.15,
+    "elbow_joint": 0.08
+  },
+  "base_x_target": 1.08,
+  "reason": "tolerances held for 1.00 simulation seconds",
+  "errors": {
+    "lift_joint": 1.7732482149313e-12,
+    "tray_rotation_joint": 2.1316282072803006e-14,
+    "shoulder_joint": 1.857364262392025e-11,
+    "elbow_joint": 2.6469035296905474e-11
+  },
+  "x_error": 0.009854883194066355,
+  "observed": {
+    "x": 1.0701451168059337,
+    "y": -3.224499887369118e-14,
+    "joints": {
+      "elbow_joint": 0.08000000002646904,
+      "lift_joint": 0.29999999999822674,
+      "shoulder_joint": -0.14999999998142635,
+      "tray_rotation_joint": 2.8999999999999786
+    },
+    "sim_time": 56.02,
+    "samples": 200
+  }
+}

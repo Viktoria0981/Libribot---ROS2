@@ -1,0 +1,7 @@
+$ /usr/bin/python3 /workspace/scripts/run_task.py --x 1.2 --lift 0.22 --tray 3.14159 --shoulder 0.0 --elbow 0.0 --inject-pose-loss-at 0.35
+
+usage: run_task.py [-h] [--x X] [--lift LIFT] [--tray TRAY]
+                   [--shoulder SHOULDER] [--elbow ELBOW]
+                   [--clear-elbow CLEAR_ELBOW] [--book-elbow BOOK_ELBOW]
+                   [--book-shoulder BOOK_SHOULDER]
+run_task.py: error: unrecognized arguments: --inject-pose-loss-at 0.35

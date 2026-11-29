@@ -1,0 +1,4 @@
+$ /usr/bin/python3 /workspace/test/check_task.py --mode safe --hold 1.0 --wall-timeout 25 --json /workspace/evidence/fault/safe.json
+
+PASS: tolerances held for 1.00 simulation seconds
+{"x": 4.664849208714949e-22, "y": -6.000495073368622e-13, "joints": {"elbow_joint": 2.6000000000018653, "lift_joint": 0.09999999999855971, "shoulder_joint": -1.3999999999966708, "tray_rotation_joint": 4.264719407415072e-18}, "sim_time": 2.66, "samples": 201}

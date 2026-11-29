@@ -1,0 +1,59 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-11-29-19-19-22-608121-57255e65b4b8-110
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [131]
+[INFO] [gz-2]: process started with pid [132]
+[INFO] [parameter_bridge-3]: process started with pid [133]
+[INFO] [simulation_clock-4]: process started with pid [134]
+[INFO] [create-5]: process started with pid [135]
+[robot_state_publisher-1] [WARN] [1795979962.897829657] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-1] [INFO] [1795979962.898183645] [robot_state_publisher]: Robot initialized
+[create-5] [INFO] [1795979962.905656929] [ros_gz_sim]: Waiting messages on topic [/robot_description].
+[parameter_bridge-3] [INFO] [1795979962.980505568] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1795979962.985643120] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/model/libribot/pose (gz.msgs.Pose_V) -> /model/libribot/pose (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1795979962.990006046] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [create-5]: sending signal 'SIGINT' to process[create-5]
+[INFO] [simulation_clock-4]: sending signal 'SIGINT' to process[simulation_clock-4]
+[INFO] [parameter_bridge-3]: sending signal 'SIGINT' to process[parameter_bridge-3]
+[INFO] [gz-2]: sending signal 'SIGINT' to process[gz-2]
+[INFO] [robot_state_publisher-1]: sending signal 'SIGINT' to process[robot_state_publisher-1]
+[simulation_clock-4] Traceback (most recent call last):
+[simulation_clock-4]   File "/tmp/hw08-install/libribot_description/lib/libribot_description/simulation_clock", line 39, in <module>
+[simulation_clock-4]     main()
+[simulation_clock-4]   File "/tmp/hw08-install/libribot_description/lib/libribot_description/simulation_clock", line 28, in main
+[simulation_clock-4]     node = SimulationClock()
+[simulation_clock-4]            ^^^^^^^^^^^^^^^^^
+[simulation_clock-4]   File "/tmp/hw08-install/libribot_description/lib/libribot_description/simulation_clock", line 15, in __init__
+[simulation_clock-4]     self.create_subscription(
+[simulation_clock-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1636, in create_subscription
+[ERROR] [simulation_clock-4]: process has died [pid 134, exit code -2, cmd '/tmp/hw08-install/libribot_description/lib/libribot_description/simulation_clock --ros-args'].
+[create-5] [INFO] [1795979963.329367038] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-1] [INFO] [1795979963.329387403] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-3] [INFO] [1795979963.329395087] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[simulation_clock-4]     check_is_valid_msg_type(msg_type)
+[simulation_clock-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/type_support.py", line 35, in check_is_valid_msg_type
+[simulation_clock-4]     check_for_type_support(msg_type)
+[simulation_clock-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/type_support.py", line 29, in check_for_type_support
+[simulation_clock-4]     msg_or_srv_type.__class__.__import_type_support__()
+[simulation_clock-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/tf2_msgs/msg/_tf_message.py", line 52, in __import_type_support__
+[simulation_clock-4]     from geometry_msgs.msg import TransformStamped
+[simulation_clock-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/geometry_msgs/msg/__init__.py", line 9, in <module>
+[simulation_clock-4]     from geometry_msgs.msg._point_stamped import PointStamped  # noqa: F401
+[simulation_clock-4]     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[simulation_clock-4]   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+[simulation_clock-4]   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+[simulation_clock-4]   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+[simulation_clock-4]   File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+[simulation_clock-4]   File "<frozen importlib._bootstrap_external>", line 1076, in get_code
+[simulation_clock-4]   File "<frozen importlib._bootstrap_external>", line 509, in cache_from_source
+[simulation_clock-4] KeyboardInterrupt
+[create-5] [INFO] [1795979963.333914363] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-3] [INFO] [1795979963.335976364] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-1] [INFO] [1795979963.337660771] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 133]
+[INFO] [robot_state_publisher-1]: process has finished cleanly [pid 131]
+[create-5] [WARN] [1795979968.067950449] [ros_gz_sim]: Waiting for service [/world/libribot/create] to become available ...
+[create-5] [INFO] [1795979968.067996419] [ros_gz_sim]: Entity creation was interrupted.
+[INFO] [create-5]: process has finished cleanly [pid 135]
+[ERROR] [gz-2]: process[gz-2] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [gz-2]: sending signal 'SIGTERM' to process[gz-2]

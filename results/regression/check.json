@@ -1,0 +1,42 @@
+{
+  "mode": "fault",
+  "goal": {
+    "x": 1.2,
+    "lift": 0.22,
+    "tray": 3.14159,
+    "shoulder": 0.0,
+    "elbow": 0.0
+  },
+  "passed": true,
+  "initial": {
+    "pose": [
+      4.664849208714949e-22,
+      -6.000495073368622e-13
+    ],
+    "joints": {
+      "lift_joint": 0.09999020002076699,
+      "tray_rotation_joint": 4.7499818843435864e-12,
+      "shoulder_joint": -1.3999999999983348,
+      "elbow_joint": 2.6000000000009322
+    }
+  },
+  "pose_at_fault_detection": [
+    0.36040776217820575,
+    -1.890826122429059e-14
+  ],
+  "task_exit": 1,
+  "task_error": "Нет свежих координат Gazebo",
+  "fault_to_exit_wall": 3.124,
+  "base_drift": 4.936997665350162e-06,
+  "safe_hold_sim": 1.0,
+  "safe_pose": [
+    1.2543303079938155,
+    -4.491928977954825e-14
+  ],
+  "safe_joints": {
+    "lift_joint": 0.09999999719848829,
+    "tray_rotation_joint": 7.150660467227572e-19,
+    "shoulder_joint": -1.399999999996668,
+    "elbow_joint": 2.600000000001834
+  }
+}

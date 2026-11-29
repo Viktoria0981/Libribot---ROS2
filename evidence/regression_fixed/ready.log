@@ -1,0 +1,4 @@
+$ /usr/bin/python3 /workspace/test/check_task.py --mode ready --wall-timeout 90 --json /workspace/evidence/regression_fixed/ready.json
+
+PASS: fresh clock, model pose, and four joints
+{"x": 4.664849208714949e-22, "y": -6.000495073368622e-13, "joints": {"elbow_joint": 2.600000000011377, "lift_joint": 0.09997105733089197, "shoulder_joint": -1.3999999999796833, "tray_rotation_joint": 4.749982132556598e-12}, "sim_time": 0.6000000000000001, "samples": 0}

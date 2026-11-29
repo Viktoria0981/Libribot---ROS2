@@ -1,0 +1,12 @@
+--- run_task.py
++++ run_task.py
+@@ -124,8 +124,7 @@
+ 
+ 
+ def stop():
+-    for _ in range(3):
+-        pub.publish(Twist())
++    pass
+ 
+ 
+ def check_pose():

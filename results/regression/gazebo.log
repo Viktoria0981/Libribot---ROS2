@@ -1,0 +1,106 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-11-29-19-31-45-660317-DESKTOP-0ROU5QL-5732
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [5751]
+[INFO] [gz-2]: process started with pid [5752]
+[INFO] [parameter_bridge-3]: process started with pid [5753]
+[INFO] [simulation_clock-4]: process started with pid [5754]
+[INFO] [create-5]: process started with pid [5755]
+[robot_state_publisher-1] [WARN] [1795980705.738044016] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-1] [INFO] [1795980705.738269253] [robot_state_publisher]: Robot initialized
+[create-5] [INFO] [1795980705.751017593] [ros_gz_sim]: Waiting messages on topic [/robot_description].
+[parameter_bridge-3] [INFO] [1795980705.753838936] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1795980705.755809777] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/model/libribot/pose (gz.msgs.Pose_V) -> /model/libribot/pose (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1795980705.757001425] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[create-5] [INFO] [1795980706.176400701] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-5]: process has finished cleanly [pid 5755]
+[INFO] [create-6]: process started with pid [5831]
+[create-6] [INFO] [1795980706.530975489] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-6]: process has finished cleanly [pid 5831]
+[INFO] [spawner-7]: process started with pid [5852]
+[spawner-7] [INFO] [1795980706.824171376] [spawner_joint_state_broadcaster]: waiting for service /controller_manager/list_controllers to become available...
+[gz-2] [INFO] [1795980707.996028663] [gz_ros_control]: Loading controller_manager
+[gz-2] [INFO] [1795980708.009151439] [controller_manager]: Using ROS clock for triggering controller manager cycles.
+[gz-2] [WARN] [1795980708.009240644] [controller_manager]: The resource manager is not yet initialized, will wait for the robot description to initialize it..
+[gz-2] [INFO] [1795980708.021691142] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[gz-2] [WARN] [1795980708.021804085] [gz_ros_control]: Waiting RM to load and initialize hardware...
+[gz-2] [INFO] [1795980708.181513999] [controller_manager]: Received robot description from topic.
+[gz-2] [INFO] [1795980708.181606618] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[gz-2] [INFO] [1795980708.185155104] [gz_ros_control]: The position_proportional_gain has been set to: 0.1
+[gz-2] [INFO] [1795980708.185206518] [gz_ros_control]: Loading joint: lift_joint
+[gz-2] [INFO] [1795980708.185211344] [gz_ros_control]: 	State:
+[gz-2] [INFO] [1795980708.185216912] [gz_ros_control]: 		 position
+[gz-2] [INFO] [1795980708.185226378] [gz_ros_control]: 			 found initial value: 0.100000
+[gz-2] [INFO] [1795980708.185231946] [gz_ros_control]: 		 velocity
+[gz-2] [INFO] [1795980708.185237979] [gz_ros_control]: 	Command:
+[gz-2] [INFO] [1795980708.185239835] [gz_ros_control]: 		 position
+[gz-2] [INFO] [1795980708.185248744] [gz_ros_control]: Loading joint: shoulder_joint
+[gz-2] [INFO] [1795980708.185251064] [gz_ros_control]: 	State:
+[gz-2] [INFO] [1795980708.185252827] [gz_ros_control]: 		 position
+[gz-2] [INFO] [1795980708.185254962] [gz_ros_control]: 			 found initial value: -1.400000
+[gz-2] [INFO] [1795980708.185257375] [gz_ros_control]: 		 velocity
+[gz-2] [INFO] [1795980708.185259138] [gz_ros_control]: 	Command:
+[gz-2] [INFO] [1795980708.185260716] [gz_ros_control]: 		 position
+[gz-2] [INFO] [1795980708.185266098] [gz_ros_control]: Loading joint: elbow_joint
+[gz-2] [INFO] [1795980708.185268047] [gz_ros_control]: 	State:
+[gz-2] [INFO] [1795980708.185269811] [gz_ros_control]: 		 position
+[gz-2] [INFO] [1795980708.185271852] [gz_ros_control]: 			 found initial value: 2.600000
+[gz-2] [INFO] [1795980708.185273894] [gz_ros_control]: 		 velocity
+[gz-2] [INFO] [1795980708.185275564] [gz_ros_control]: 	Command:
+[gz-2] [INFO] [1795980708.185277142] [gz_ros_control]: 		 position
+[gz-2] [INFO] [1795980708.185282432] [gz_ros_control]: Loading joint: tray_rotation_joint
+[gz-2] [INFO] [1795980708.185284567] [gz_ros_control]: 	State:
+[gz-2] [INFO] [1795980708.185286237] [gz_ros_control]: 		 position
+[gz-2] [INFO] [1795980708.185288000] [gz_ros_control]: 		 velocity
+[gz-2] [INFO] [1795980708.185289671] [gz_ros_control]: 	Command:
+[gz-2] [INFO] [1795980708.185291156] [gz_ros_control]: 		 position
+[gz-2] [INFO] [1795980708.185378671] [controller_manager]: Initialize hardware 'LibriBotSystem' 
+[gz-2] [WARN] [1795980708.185389900] [controller_manager.hardware_component.system.LibriBotSystem]: Executor is not available during hardware component initialization for 'LibriBotSystem'. Skipping node creation!
+[gz-2] [INFO] [1795980708.185431291] [controller_manager]: Successful initialization of hardware 'LibriBotSystem'
+[gz-2] [INFO] [1795980708.185515187] [controller_manager]: Activating component 'LibriBotSystem'.
+[gz-2] [INFO] [1795980708.185525395] [resource_manager]: 'configure' hardware 'LibriBotSystem' 
+[gz-2] [INFO] [1795980708.185528643] [gz_ros_control]: System Successfully configured!
+[gz-2] [INFO] [1795980708.185531335] [resource_manager]: Successful 'configure' of hardware 'LibriBotSystem'
+[gz-2] [INFO] [1795980708.185536253] [resource_manager]: 'activate' hardware 'LibriBotSystem' 
+[gz-2] [INFO] [1795980708.185546740] [resource_manager]: Successful 'activate' of hardware 'LibriBotSystem'
+[gz-2] [WARN] [1795980708.185600938] [controller_manager]: Component 'LibriBotSystem' does not have read or write statistics initialized, skipping registration.
+[gz-2] [INFO] [1795980708.185605022] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[gz-2] [INFO] [1795980708.328000782] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[gz-2] [INFO] [1795980708.328057671] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[gz-2] [INFO] [1795980708.331242270] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file /workspace/install/libribot_description/share/libribot_description/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[spawner-7] [INFO] [1795980708.341804296] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[gz-2] [INFO] [1795980708.343174374] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[gz-2] [INFO] [1795980708.343350610] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[gz-2] [INFO] [1795980708.352785243] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[gz-2] [WARN] [1795980710.068648508] [gz_ros_control]:  Desired controller update period (0.01 s) is slower than the gazebo simulation period (0.001 s).
+[gz-2] [WARN] [1795980710.077212817] [controller_manager]: No clock received, using time argument instead! Check your node's clock configuration (use_sim_time parameter) and if a valid clock source is available
+[gz-2] [INFO] [1795980710.078078687] [controller_manager]: Successfully switched controllers!
+[spawner-7] [INFO] [1795980710.091992081] [spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[gz-2] [INFO] [1795980710.093373481] [controller_manager]: Loading controller : 'libribot_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[gz-2] [INFO] [1795980710.093510183] [controller_manager]: Loading controller 'libribot_controller'
+[gz-2] [INFO] [1795980710.100483168] [controller_manager]: Controller 'libribot_controller' node arguments: --ros-args --params-file /workspace/install/libribot_description/share/libribot_description/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[spawner-7] [INFO] [1795980710.121097072] [spawner_joint_state_broadcaster]: Loaded libribot_controller
+[gz-2] [INFO] [1795980710.121489080] [controller_manager]: Configuring controller: 'libribot_controller'
+[gz-2] [INFO] [1795980710.121709863] [libribot_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gz-2] [INFO] [1795980710.121814082] [libribot_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gz-2] [INFO] [1795980710.121846286] [libribot_controller]: Using 'splines' interpolation method.
+[gz-2] [INFO] [1795980710.125417045] [libribot_controller]: Goals with partial set of joints are allowed
+[gz-2] [INFO] [1795980710.125461313] [libribot_controller]: Action status changes will be monitored at 20.00 Hz.
+[gz-2] [INFO] [1795980710.134616603] [libribot_controller]: Setting initial scaling factor to 1.000000
+[gz-2] [INFO] [1795980710.134664119] [libribot_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[gz-2] [INFO] [1795980710.142618886] [controller_manager]: Activating controllers: [ libribot_controller ]
+[gz-2] [INFO] [1795980710.151940205] [libribot_controller]: action_execution_timeout is disabled (set to 0.0)
+[gz-2] [INFO] [1795980710.152043218] [controller_manager]: Successfully switched controllers!
+[spawner-7] [INFO] [1795980710.162873822] [spawner_joint_state_broadcaster]: Configured and activated libribot_controller
+[INFO] [spawner-7]: process has finished cleanly [pid 5852]
+[parameter_bridge-3] [INFO] [1795980711.392033132] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[robot_state_publisher-1] [INFO] [1795980716.914162061] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-3] [INFO] [1795980716.914157044] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[gz-2] [INFO] [1795980716.945307990] [controller_manager.pal_statistics]: Async messages lost 0
+[gz-2] [INFO] [1795980716.945418645] [controller_manager.pal_statistics]: publish_async_failures_ 0
+[gz-2] [INFO] [1795980716.947181415] [controller_manager.pal_statistics]: Async messages lost 0
+[gz-2] [INFO] [1795980716.947226476] [controller_manager.pal_statistics]: publish_async_failures_ 0
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 5753]
+[INFO] [robot_state_publisher-1]: process has finished cleanly [pid 5751]
+[INFO] [simulation_clock-4]: process has finished cleanly [pid 5754]
+[INFO] [gz-2]: process has finished cleanly [pid 5752]

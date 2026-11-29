@@ -1,0 +1,31 @@
+
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    libribot_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+libribot_controller:
+  ros__parameters:
+    joints:
+      - lift_joint
+      - shoulder_joint
+      - elbow_joint
+      - tray_rotation_joint
+
+    command_interfaces:
+      - position
+
+    state_interfaces:
+      - position
+      - velocity
+
+    allow_partial_joints_goal: true
+
+    constraints:
+      goal_time: 2.0
+      lift_joint: {goal: 0.01}

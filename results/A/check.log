@@ -1,0 +1,162 @@
+{
+  "mode": "success",
+  "goal": {
+    "x": 1.2,
+    "lift": 0.22,
+    "tray": 3.14159,
+    "shoulder": 0.0,
+    "elbow": 0.0
+  },
+  "passed": true,
+  "initial": {
+    "pose": [
+      4.664849208714949e-22,
+      -6.000495073368622e-13
+    ],
+    "joints": {
+      "lift_joint": 0.09999020002076699,
+      "tray_rotation_joint": 4.7499818843435864e-12,
+      "shoulder_joint": -1.3999999999983348,
+      "elbow_joint": 2.6000000000009322
+    }
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "hold_sim": 1.0,
+      "pose": [
+        1.19025815464956,
+        4.716312821776412e-16
+      ],
+      "joints": {
+        "lift_joint": 0.09999999999855984,
+        "tray_rotation_joint": 2.0586675032796544e-16,
+        "shoulder_joint": -1.3999999999966681,
+        "elbow_joint": 2.600000000001832
+      },
+      "sim": 6.5
+    },
+    {
+      "stage": 2,
+      "hold_sim": 1.0,
+      "pose": [
+        1.19025815464956,
+        4.716312821776412e-16
+      ],
+      "joints": {
+        "lift_joint": 0.21999823140981276,
+        "tray_rotation_joint": 9.772358116964484e-20,
+        "shoulder_joint": -1.3999999999965926,
+        "elbow_joint": 2.600000000001859
+      },
+      "sim": 12.64
+    },
+    {
+      "stage": 3,
+      "hold_sim": 1.0,
+      "pose": [
+        1.19025815464956,
+        4.716312821776412e-16
+      ],
+      "joints": {
+        "lift_joint": 0.21999999999855271,
+        "tray_rotation_joint": 3.1415897726837065,
+        "shoulder_joint": -1.3999999999966946,
+        "elbow_joint": 2.6000000000019186
+      },
+      "sim": 22.12
+    },
+    {
+      "stage": 4,
+      "hold_sim": 1.0,
+      "pose": [
+        1.19025815464956,
+        4.716312821776412e-16
+      ],
+      "joints": {
+        "lift_joint": 0.2199999999985254,
+        "tray_rotation_joint": 3.141589999999727,
+        "shoulder_joint": -1.3999999999964325,
+        "elbow_joint": 2.4000003628476625
+      },
+      "sim": 27.06
+    },
+    {
+      "stage": 5,
+      "hold_sim": 1.0,
+      "pose": [
+        1.19025815464956,
+        4.716312821776412e-16
+      ],
+      "joints": {
+        "lift_joint": 0.2199999999982786,
+        "tray_rotation_joint": 3.1415899999999786,
+        "shoulder_joint": -0.44811450694848876,
+        "elbow_joint": 2.3999999998438093
+      },
+      "sim": 33.22
+    },
+    {
+      "stage": 6,
+      "hold_sim": 1.0,
+      "pose": [
+        1.19025815464956,
+        4.716312821776412e-16
+      ],
+      "joints": {
+        "lift_joint": 0.21999999999852582,
+        "tray_rotation_joint": 3.1415899999999786,
+        "shoulder_joint": -1.3999997439929153,
+        "elbow_joint": 2.4000000000029043
+      },
+      "sim": 39.32
+    },
+    {
+      "stage": 7,
+      "hold_sim": 1.0,
+      "pose": [
+        1.19025815464956,
+        4.716312821776412e-16
+      ],
+      "joints": {
+        "lift_joint": 0.2199999999986168,
+        "tray_rotation_joint": 3.1415899999999786,
+        "shoulder_joint": -1.3999999999969257,
+        "elbow_joint": 2.3154709264140243e-07
+      },
+      "sim": 46.48
+    },
+    {
+      "stage": 8,
+      "hold_sim": 1.0,
+      "pose": [
+        1.19025815464956,
+        4.716312821776412e-16
+      ],
+      "joints": {
+        "lift_joint": 0.21999999999820138,
+        "tray_rotation_joint": 3.1415899999999786,
+        "shoulder_joint": -2.470166098594033e-07,
+        "elbow_joint": 2.681996070876668e-11
+      },
+      "sim": 52.62
+    },
+    {
+      "stage": 9,
+      "hold_sim": 1.0,
+      "pose": [
+        1.19025815464956,
+        4.716312821776412e-16
+      ],
+      "joints": {
+        "lift_joint": 0.21999999999820138,
+        "tray_rotation_joint": 3.1415899999999786,
+        "shoulder_joint": 1.3390706612802968e-11,
+        "elbow_joint": 2.6792752563500376e-11
+      },
+      "sim": 53.64
+    }
+  ],
+  "base_drift_after_arrival": 0.0,
+  "elapsed_sim": 53.58
+}
